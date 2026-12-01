@@ -1,1 +1,1 @@
-# DBMS_nosql
+# DBMS_Lab_NoSQL
